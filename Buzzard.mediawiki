@@ -1,0 +1,8 @@
+The '''Buzzard''' is a straight-winged aircraft with a tricycle undercarriage, powered by two Derwent engines slung under the wings.  Designed by NathanKell, it has the distinction of being the first vehicle flown by the GoForLaunch program.
+
+= Images =
+[http://i.imgur.com/Ha0Qq0Q.png The Buzzard in the hangar]
+
+= Flights =
+== Mission 1 ==
+Peter "tets" Santos-Dumont flew the Buzzard for an attack on the altitude record, achieving a height of just over 20km (12.4mi; 65,600ft) in a flight lasting 19½ minutes.
