@@ -13,6 +13,8 @@ A total of 3 vehicles were launched, all were successes.
 == Mission 2A ==
 === Flight 1 ===
 The first launch of the family was an SR1 aiming to breach an altitude of 50km.  It cleared this by a handsome margin, peaking at over 59km (36⅔mi; 194,000ft).  It transmitted much interesting data on the temperature and pressure of the upper atmosphere.  The rocket was then recovered by parachute.
+
+[https://raw.githubusercontent.com/KSP-RO/GoForLaunch/master/Patches/sr1-1.png Mission patch]
 === Flight 2 ===
 Flight of SR1(W), angled to give similar data from a little further off the coast of Florida.  During the ascent, the fins failed shortly after max-Q, but the vehicle remained stable due to its spin, and again exceeded 50km altitude and returned valuable scientific data.  As planned, the vehicle splashed down hard in the Atlantic and was destroyed.
 === Flight 3 ===
