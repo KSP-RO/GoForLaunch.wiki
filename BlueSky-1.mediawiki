@@ -1,7 +1,7 @@
 The '''BlueSky 1''' is a family of two-stage sounding rockets, initially designed by Soundnfury and further developed by NathanKell.
 
 = Design and Development =
-The basic BlueSky 1 has two liquid-fuelled stages, both utilising WAC Corporal engines burning Aniline/Furfuryl/Nitric Acid.  The upper stage, massing 258kg (569lb), has a single motor, while the 465kg (1025lb) lower stage has two.
+The basic BlueSky 1 has two liquid-fuelled stages, both utilising WAC Corporal engines burning Aniline/Furfuryl/Nitric Acid.  The upper stage, massing 258kg (569lb), has a single motor, while the 465kg (1,025lb) lower stage has two.
 
 The burn times are 49 seconds for the lower stage, and 47 seconds for the upper.  The vehicle is hot-staged - i.e. the upper stage is ignited before stage separation - to ensure no ullage gas is ingested by the engine.  A pair of solid-fuel separation motors are mounted near the top of the lower stage to guarantee a clean separation.
 
