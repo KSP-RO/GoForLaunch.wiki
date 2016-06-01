@@ -1,4 +1,4 @@
-The '''Buzzard''' is a straight-winged aircraft with a tricycle undercarriage, powered by two Derwent engines slung under the wings.  Designed by NathanKell, it has the distinction of being the first vehicle flown by the GoForLaunch program.
+The '''Buzzard''' is a straight-winged aircraft with a tricycle undercarriage, powered by two Derwent V engines slung under the wings.  Designed by NathanKell, it has the distinction of being the first vehicle flown by the GoForLaunch program.
 
 = Images =
 [http://i.imgur.com/Ha0Qq0Q.png The Buzzard in the hangar]
