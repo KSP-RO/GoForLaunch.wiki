@@ -1,6 +1,10 @@
 = Aircraft =
 
-* [[Buzzard]]: a twin-jet research plane.
+* [[Buzzard]]: a twin-jet research aircraft.
+* [[Buzzsaw]]: a twin-jet swept wing variant of the Buzzard.
+* [[Lamprey]]: a new-build swept wing research aircraft.
+* [[Clydesdale]]: a twin-prop transport aircraft.
+* [[Spark]]: a rocket-powered research aircraft.
 
 = Rockets =
 
