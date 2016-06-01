@@ -1,5 +1,5 @@
 == Mission 1 ==
-[[Buzzard#mission-1|Manned flight of the Buzzard aeroplane]].
+[[Buzzard#mission-1|Manned flight of the Buzzard aeroplane]].  Success.
 
 == Mission 2A ==
 * [[SR1#flight-1|Flight 1: SR1]]
@@ -9,6 +9,14 @@
 * [[SR2#flight-5|Flight 5: SR2]]
 * [[BlueSky-1#flight-6|Flight 6: BlueSky 1B]]
 * [[BlueSky-1#flight-7|Flight 7: BlueSky 1C]]
+All were successful.
 
 == Mission 2B ==
-This section is a stub; you can help by expanding it.
+* [[A4-3S#flight-1|Flight 1: A4-3S]] - partial success (underperformance).
+* [[A4-3S#flight-2|Flight 2: A4-3S]] - third stage failure.
+* [[A4-3S#flight-3|Flight 3: A4-3S]] - success.
+* [[A4-B#flight-4|Flight 4: A4-B]] - partial success (data mismanagement caused loss of some science).
+* [[A4-B#flight-5|Flight 5: A4-B]] - total success.
+
+== Mission 3 ==
+'''Planned''' flight of [[Clydesdale]]/[[Spark]].
