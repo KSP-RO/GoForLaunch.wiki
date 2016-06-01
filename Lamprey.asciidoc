@@ -1,0 +1,8 @@
+The '''Lamprey''' is a swept-winged aircraft with a tricycle undercarriage, powered by two Derwent V engines (impersonating a single Nene) in the fuselage.  Designed by NathanKell, it is capable of breaking the sound barrier in a dive from the stratosphere but not capable of supersonic performance in level flight, either aerodynamically or thermally (the turbines melt).
+
+= Images =
+[http://i.imgur.com/zCfAVXT.png The Lamprey in the hangar]
+
+= Flights =
+== Mission 2 (SCRUBBED) ==
+A Lamprey research flight was scheduled during Mission 2 but was scrubbed.
