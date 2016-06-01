@@ -9,6 +9,7 @@ The lift-off mass of the SR1 is 301kg (664lb).  The SR1(W) is slightly lighter, 
 
 = Launches =
 All SR1 launches were from Cape Canaveral, FL.
+A total of 3 vehicles were launched, all were successes.
 == Mission 2A ==
 === Flight 1 ===
 The first launch of the family was an SR1 aiming to breach an altitude of 50km.  It cleared this by a handsome margin, peaking at over 59km (36⅔mi; 194,000ft).  It transmitted much interesting data on the temperature and pressure of the upper atmosphere.  The rocket was then recovered by parachute.
