@@ -16,14 +16,23 @@ As a precursor to orbital launches, as neither the 'Able' avionics nor the satel
 * GLOM: 14,814kg (32,660lb)
 * Vac. Delta-V: 9812m/s (32,192fps)
 === Stage 1 ===
+* Engine: A-4 burning Ethanol/LOX, with HTP turbopump
+* Thrust: 311.8kN (70klbf)
+* Sea Level Isp: 203 seconds (1,991m/s)
 * Wet mass: 12,283kg (27,079lb)
 * Dry mass: 2,478kg (5,463lb)
 * Vac. Delta-V: 2,541m/s (8,337fps) (in stack)
 === Stage 2 ===
+* Engine: AJ10-37 burning UDMH/IWFNA, pressure fed
+* Thrust: 33.8kN (7.6klbf)
+* Vacuum Isp: 271 seconds (2,658m/s)
 * Wet mass: 2,082kg (4,590lb)
 * Dry mass: 493kg (1,087lb)
 * Vac. Delta-V: 2,586m/s (8,484fps) (in stack)
 === Stage 3 ===
+* Engine: XASR-1 burning Aniline/Furfuryl/IRFNA-III, pressure fed
+* Thrust: 13.8kN (3.09klbf)
+* Vacuum Isp: 235.4 seconds (2,309m/s)
 * Wet mass: 439kg (968lb)
 * Dry mass: 49kg (108lb)
 * Vac. Delta-V: 4,685m/s (15,371fps) (with 10kg (22lb) payload)
