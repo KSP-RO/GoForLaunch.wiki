@@ -22,12 +22,12 @@ All were successful.
 Supersonic flights of [[Clydesdale]]/[[Spark]].
 
 == Mission 4 ==
-Suborbital spaceflight of [[Flicker]].
+Suborbital [[Flicker#mission-4|manned spaceflight]] of [[Flicker]].
 
 == Mission 5 ==
-Suborbital spaceflight of [[Flicker B]].
+Suborbital [[Flicker#mission-5|manned spaceflight]] of [[Flicker|Flicker B]].
 
 == Mission 6 ==
 Launching a satellite!
-* 3 flights of [[BlueSky-2AWG]] sounding rocket for booster engine development.
+* 3 flights of [[BlueSky-2A|BlueSky-2AWG]] sounding rocket for booster engine development.
 * '''Planned''' launch of [[BlueSky-2A]] to orbit our first artificial satellite.
