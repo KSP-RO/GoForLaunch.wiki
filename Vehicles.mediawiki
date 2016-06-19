@@ -5,6 +5,7 @@
 * [[Lamprey]]: a new-build swept wing research aircraft.
 * [[Clydesdale]]: a twin-prop transport aircraft.
 * [[Spark]]: a rocket-powered research aircraft.
+* [[Flicker]]: a rocket-powered research spaceplane.
 
 = Rockets =
 
