@@ -1,4 +1,4 @@
-The '''Clydesdale''' is a straight-winged aircraft with a tricycle undercarriage, powered by two Jumo 213E engines slung under the wings.  Designed by NathanKell as the carrier aircraft for the '''Spark''' supersonic research rocketplane. In addition, a jet variant was tested but found insufficiently improved over the original version to warrant production.
+The '''Clydesdale''' is a straight-winged aircraft with a tricycle undercarriage, powered by two Jumo 213E engines slung under the wings.  Designed by NathanKell as the carrier aircraft for the '''[[Spark]]''' supersonic research rocketplane. In addition, a jet variant was tested but found insufficiently improved over the original version to warrant production.
 
 = Images =
 [http://i.imgur.com/2ML4VOr.png The Clydesdale in the hangar]
@@ -8,5 +8,5 @@ The '''Clydesdale''' is a straight-winged aircraft with a tricycle undercarriage
 [http://i.imgur.com/q42Mi3z.png Clydesdale carrying a Spark]
 
 = Flights =
-== Mission 3 (PLANNED) ==
-The Clydesdale is scheduled to carry the Spark rocketplane on its record attempts.
+== Mission 3 ==
+The Clydesdale carried the [[Spark]] rocketplane on its [[Spark#mission-3|record attempts]].
