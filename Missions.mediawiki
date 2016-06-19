@@ -19,4 +19,15 @@ All were successful.
 * [[A4-B#flight-5|Flight 5: A4-B]] - total success.
 
 == Mission 3 ==
-'''Planned''' flight of [[Clydesdale]]/[[Spark]].
+Supersonic flights of [[Clydesdale]]/[[Spark]].
+
+== Mission 4 ==
+Suborbital spaceflight of [[Flicker]].
+
+== Mission 5 ==
+Suborbital spaceflight of [[Flicker B]].
+
+== Mission 6 ==
+Launching a satellite!
+* 3 flights of [[BlueSky-2AWG]] sounding rocket for booster engine development.
+* '''Planned''' launch of [[BlueSky-2A]] to orbit our first artificial satellite.
