@@ -19,7 +19,7 @@ All were successful.
 * [[A4-B#flight-5|Flight 5: A4-B]] - total success.
 
 == Mission 3 ==
-Supersonic flights of [[Clydesdale]]/[[Spark]].
+Supersonic [[Spark#mission-3|manned flights]] of [[Clydesdale]]/[[Spark]].
 
 == Mission 4 ==
 Suborbital [[Flicker#mission-4|manned spaceflight]] of [[Flicker]].
