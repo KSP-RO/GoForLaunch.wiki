@@ -29,5 +29,5 @@ Suborbital [[Flicker#mission-5|manned spaceflight]] of [[Flicker|Flicker B]].
 
 == Mission 6 ==
 Launching a satellite!
-* 3 flights of [[BlueSky-2A|BlueSky-2AWG]] sounding rocket for booster engine development.
-* '''Planned''' launch of [[BlueSky-2A]] to orbit our first artificial satellite.
+* 3 [[BlueSky-2#mission-6a|flights]] of [[BlueSky-2|BlueSky 2AWG]] sounding rocket for booster engine development.
+* '''Planned''' [[BlueSky-2#mission-6b|launch]] of [[BlueSky-2|BlueSky 2A]] to orbit our first artificial satellite.
