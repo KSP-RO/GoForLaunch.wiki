@@ -1,0 +1,15 @@
+The '''Flicker''' is a delta-winged mixed-propulsion spaceplane with a tricycle undercarriage. It is carried to altitude by jettisonable Derwent V jet pods (4x) and then climbs to space using twin XLR11 rocket engines in the tail section.  Designed by NathanKell for hypersonic, high-altitude, and low-suborbital research.
+
+An improved model, the Flicker B, features cold gas RCS for attitude control when above 60 kilometers and at low dynamic pressure.
+
+= Images =
+[http://i.imgur.com/kHytWuN.png The Flicker A in the hangar]
+
+[http://i.imgur.com/tayU0L8.png The Flicker B in the hangar]
+
+= Flights =
+== Mission 4 ==
+Suborbital flight to just over the Karman line. Billie Adams is the first woman in space.
+
+== Mission 5 ==
+Suborbital flight to 148km. Erica Winkler holds the new crewed space record.
