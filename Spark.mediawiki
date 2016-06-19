@@ -1,4 +1,4 @@
-The '''Spark''' is a delta-winged rocketplane with a tricycle undercarriage, powered by a single XLR11 rocket engine in the tail.  Designed by NathanKell for supersonic and high-altitude research. it is capable of taking off under its own power but most effective when carried to altitude by a Clydesdale transport.
+The '''Spark''' is a delta-winged rocketplane with a tricycle undercarriage, powered by a single XLR11 rocket engine in the tail.  Designed by NathanKell for supersonic and high-altitude research. it is capable of taking off under its own power but most effective when carried to altitude by a [[Clydesdale]] transport.
 
 = Images =
 [http://i.imgur.com/pXdnBfN.png The Spark in the hangar]
@@ -7,7 +7,7 @@ The '''Spark''' is a delta-winged rocketplane with a tricycle undercarriage, pow
 
 = Flights =
 == Mission 3 ==
-The Spark rocketplane was carried aloft by a Clydesdale to attempt supersonic and high-altitude flight records.
+The Spark rocketplane was carried aloft by a [[Clydesdale]] to attempt supersonic and high-altitude flight records.
 === Mission 3A ===
 First Spark-Clydesdale mission to reach Mach 4 (~1200 m/s) and 50km altitude. While the mission was technically a success, a ramp strike during landing destroyed the craft and left pilot Erica Winkler hospitalized, so it is considered a failure.
 === Mission 3B ===
