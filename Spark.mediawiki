@@ -6,5 +6,13 @@ The '''Spark''' is a delta-winged rocketplane with a tricycle undercarriage, pow
 [http://i.imgur.com/q42Mi3z.png Clydesdale carrying a Spark]
 
 = Flights =
-== Mission 3 (PLANNED) ==
-The Spark rocketplane is scheduled to be carried aloft by a Clydesdale and attempt supersonic and high-altitude flight records.
+== Mission 3 ==
+The Spark rocketplane was carried aloft by a Clydesdale to attempt supersonic and high-altitude flight records.
+=== Mission 3A ===
+First Spark-Clydesdale mission to reach Mach 4 (~1200 m/s) and 50km altitude. While the mission was technically a success, a ramp strike during landing destroyed the craft and left pilot Erica Winkler hospitalized, so it is considered a failure.
+=== Mission 3B ===
+Second Spark-Clydesdale flight, second failure during landing.  A not well defined error in the continuity of space and time made the central tank of the Spark hit the ground before the landing gear, and the craft was destroyed.  
+
+The Universe decided that this was not canon and thus never actually happened.
+=== Mission 3C ===
+A simulation was run of a final Spark-Clydesdale flight, it was higly successful and more importantly it proved the Spark's capability to land.  Still, after a lengthy summit, the GFL team concluded there was no point in flying the Spark for real again, so Mission 3C was scrubbed.
