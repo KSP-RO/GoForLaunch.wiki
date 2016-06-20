@@ -38,8 +38,14 @@ As a precursor to orbital launches, as neither the 'Able' avionics nor the satel
 * Vac. Delta-V: 4,685m/s (15,371fps) (with 10kg (22lb) payload)
 
 == Launches ==
-All BlueSky 2 launches were from Cape Canaveral, FL. A total of 3 vehicles have been launched, all were successes. 
+All BlueSky 2 launches were from Cape Canaveral, FL. A total of 6 vehicles have been launched, with 5 successes. 
 === Mission 6A ===
 Three proving flights of '''BlueSky 2AWG''' sounding rocket.  No failures were observed, and all three launches attained apogee of around 4,500km (2,800mi).
 === Mission 6B ===
-'''Planned''' satellite launch on a '''BlueSky 2A'''.
+Three satellite launch attempts on '''BlueSky 2A'''; two successes and one failure.
+==== Oboe-1 ====
+Eastward launch with pitch turn set for 300km insertion.  Successfully placed '''Oboe-1''' satellite into 3018x291km orbit, at 28.664° inclination.  This was GFL's first ever orbital launch!
+==== Oboe-2 ====
+Launch at the azimuth limit for Cape Canaveral range safety, heading 35°, in order to maximise orbital inclination.  Placed '''Oboe-2''' satellite into 2261x279km orbit at 55.464°.  Success.
+==== Oboe-3 ====
+Attempt to launch into a higher / more circular orbit.  The pitch turn was reduced, putting the insertion burn at 600km.  However, this proved too optimistic as the higher gravity losses left the kick stage about 300m/s (1,000fps) short of circularisation, at 595x-430km.  RSO destroyed the vessel to minimise re-entering debris.  The GFL public relations office characterised the mission as a "Successful Failure™".
