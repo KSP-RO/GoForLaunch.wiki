@@ -14,7 +14,7 @@ As a precursor to orbital launches, as neither the 'Able' avionics nor the satel
 * Payload: 10kg (22lb)
 * Destination: LEO (3000x300km typical)
 * GLOM: 14,814kg (32,660lb)
-* Vac. Delta-V: 9812m/s (32,192fps)
+* Vac. Delta-V: 9801m/s (32,156fps)
 === Stage 1 ===
 * Engine: A-4 burning Ethanol/LOX, with HTP turbopump
 * Thrust: 311.8kN (70klbf)
@@ -28,7 +28,7 @@ As a precursor to orbital launches, as neither the 'Able' avionics nor the satel
 * Vacuum Isp: 271 seconds (2,658m/s)
 * Wet mass: 2,082kg (4,590lb)
 * Dry mass: 493kg (1,087lb)
-* Vac. Delta-V: 2,586m/s (8,484fps) (in stack)
+* Vac. Delta-V: 2,574m/s (8,445fps) (in stack)
 === Stage 3 ===
 * Engine: XASR-1 burning Aniline/Furfuryl/IRFNA-III, pressure fed
 * Thrust: 13.8kN (3.09klbf)
