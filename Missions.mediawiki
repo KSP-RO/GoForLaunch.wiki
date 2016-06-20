@@ -1,7 +1,9 @@
 == Mission 1 ==
 [[Buzzard#mission-1|Manned flight of the Buzzard aeroplane]].  Success.
 
-== Mission 2A ==
+== Mission 2 ==
+Sounding-rocket flights to probe the upper atmosphere and space environment.
+=== Mission 2A ===
 * [[SR1#flight-1|Flight 1: SR1]]
 * [[SR1#flight-2|Flight 2: SR1(W)]]
 * [[SR1#flight-3|Flight 3: SR1]]
@@ -11,7 +13,7 @@
 * [[BlueSky-1#flight-7|Flight 7: BlueSky 1C]]
 All were successful.
 
-== Mission 2B ==
+=== Mission 2B ===
 * [[A4-3S#flight-1|Flight 1: A4-3S]] - partial success (underperformance).
 * [[A4-3S#flight-2|Flight 2: A4-3S]] - third stage failure.
 * [[A4-3S#flight-3|Flight 3: A4-3S]] - success.
@@ -28,6 +30,11 @@ Suborbital [[Flicker#mission-4|manned spaceflight]] of [[Flicker]].
 Suborbital [[Flicker#mission-5|manned spaceflight]] of [[Flicker|Flicker B]].
 
 == Mission 6 ==
-Launching a satellite!
+Launching the first satellites!
+=== Mission 6A ===
 * 3 [[BlueSky-2#mission-6a|flights]] of [[BlueSky-2|BlueSky 2AWG]] sounding rocket for booster engine development.
-* '''Planned''' [[BlueSky-2#mission-6b|launch]] of [[BlueSky-2|BlueSky 2A]] to orbit our first artificial satellite.
+=== Mission 6B ===
+* 3 orbital launches of [[BlueSky-2|BlueSky 2A]]:
+** [[BlueSky-2#oboe-1|Launch]] to orbit our first artificial satellite, Oboe-1.  Total success.
+** [[BlueSky-2#oboe-2|Launch]] to place Oboe-2 in a 55° inclined orbit.  Total success.
+** [[BlueSky-2#oboe-3|Launch]] aiming to put Oboe-3 into a higher orbit.  Failure due to excessive ambition / gravity losses.
