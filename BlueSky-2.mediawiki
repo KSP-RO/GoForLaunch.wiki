@@ -45,6 +45,8 @@ Three proving flights of '''BlueSky 2AWG''' sounding rocket.  No failures were o
 Three satellite launch attempts on '''BlueSky 2A'''; two successes and one failure.
 ==== Oboe-1 ====
 Eastward launch with pitch turn set for 300km insertion.  Successfully placed '''Oboe-1''' satellite into 3018x291km orbit, at 28.664° inclination.  This was GFL's first ever orbital launch!
+
+[https://raw.githubusercontent.com/KSP-RO/GoForLaunch/master/Patches/oboe-1.png Mission patch]
 ==== Oboe-2 ====
 Launch at the azimuth limit for Cape Canaveral range safety, heading 35°, in order to maximise orbital inclination.  Placed '''Oboe-2''' satellite into 2261x279km orbit at 55.464°.  Success.
 ==== Oboe-3 ====
